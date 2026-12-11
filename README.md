@@ -633,8 +633,8 @@ SSM document read as `aws.iam-instance-profile`, `aws.elastic-ip`,
 `observe.GitHubTagged` lists what a subscription holds on GitHub, over the
 `observe.GitHubTagAPI` interface that a block's client or its fake GitHub
 serves. A repository counts when it carries the topic
-`observe.GitHubSubscriptionTopic` gives, which for `sub_3e304e324312` is
-`mitstack-sub-3e304e324312`. On such a repository, the lister also reports
+`observe.GitHubSubscriptionTopic` gives, which for `sub_9e8d7c6b5a40` is
+`mitstack-sub-9e8d7c6b5a40`. On such a repository, the lister also reports
 every webhook, each Actions secret and variable under a name the block lists
 in `Secrets` or `Variables`, and what each commit closing with the trailer
 `observe.GitHubSubscriptionTrailer` gives wrote. On a repository that the
